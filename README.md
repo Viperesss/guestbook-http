@@ -80,11 +80,11 @@ This is a learning project and includes several simplifications:
 
 The project will be gradually improved:
 
-* [ ] Remove `log.Fatal` from handlers
-* [ ] Add proper error handling (`http.Error`)
+* [x] Remove `log.Fatal` from handlers
+* [x] Add proper error handling (`http.Error`)
 * [ ] Implement middleware (recover, logging)
-* [ ] Add synchronization for writes (mutex)
-* [ ] Validate user input
+* [x] Add synchronization for writes (mutex)
+* [x] Validate user input
 * [ ] Enforce HTTP methods (GET/POST)
 * [ ] Refactor project structure (clean architecture)
 * [ ] Graceful shutdown
